@@ -3,13 +3,14 @@
 //需要注意：所有项目内部文件都需要英文名称，中文名称无法读取，组内用户需要赋予admin权限要不然无法编辑
 public class HelloWorld {
     public static void main(String[] args) {
-        int test=0;
-        if(test<=5){
-            System.out.println(test);
-            test++;
-        }else{
-           System.out.println("Hello World"); 
+        for(int i=0;i<6;i++){
+            if(test<=5){
+                System.out.println(test);
+            }else{
+                System.out.println("Hello World"); 
+            }
         }
+        
         System.out.println("finish");
     }
 }
